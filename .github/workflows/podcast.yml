@@ -21,16 +21,27 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_de_novo.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Gerar feeds dos podcasts
         run: |
           python3 podcast/gerar_feed.py
           if [ -f versiculo/podcast.json ]; then python3 podcast/gerar_feed.py versiculo; fi
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: .
+      # O GitHub às vezes demora a listar o artefato recém-enviado, e o deploy falhava com
+      # "No artifacts named github-pages" (metade das execuções de 28 a 30/11). Espera um pouco e tenta de novo.
+      - name: Esperar o artefato aparecer
+        run: sleep 10
       - id: deploy
-        uses: actions/deploy-pages@v4
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - name: Esperar mais antes da segunda tentativa
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 45
+      - id: deploy_de_novo
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v5
