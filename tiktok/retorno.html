@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Dino Canais · retorno do login do TikTok</title>
+</head>
+<body>
+<p id="msg">Voltando para o computador do dono dos canais…</p>
+<script>
+  // O login do TikTok só aceita endereço https; esta página só repassa o código para o autorizar.py, que espera no próprio Mac.
+  var q = location.search;
+  if (q.indexOf("code=") >= 0 || q.indexOf("error") >= 0) {
+    location.replace("http://localhost:8768/" + q);
+  } else {
+    document.getElementById("msg").textContent = "Nada a fazer aqui.";
+  }
+</script>
+</body>
+</html>
