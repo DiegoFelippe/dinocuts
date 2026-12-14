@@ -1,6 +1,7 @@
 """Gera o feed RSS do podcast "Horóscopo do Dia com a Dina" (só biblioteca padrão do Python).
 
-Só entram os episódios cuja data já chegou em Brasília, então os áudios podem ser enviados com antecedência.
+Só entram os episódios cuja data e hora ("hora" do podcast.json) já chegaram em Brasília, então os áudios podem ser
+enviados com antecedência. 14/12, dono: grade aprovada; o workflow roda de hora em hora para soltar cada um na hora.
 Uso: python3 podcast/gerar_feed.py [pasta]   (lê pasta/podcast.json e pasta/episodios.json; padrão: podcast/)
 Serve para mais de um podcast: o campo "guid" do podcast.json prefixa o id dos episódios e "hora" é a hora de saída.
 """
@@ -24,7 +25,15 @@ def _sub(pai, tag, texto=None, **attrs):
     return el
 
 
-def gerar_feed(pod: dict, episodios: list, hoje: date) -> str:
+def _saiu(ep: dict, pod: dict, hoje) -> bool:
+    """hoje = date: vale o dia inteiro (como antes); datetime: o episódio do dia só depois da hora do podcast."""
+    d = date.fromisoformat(ep["data"])
+    if isinstance(hoje, datetime):
+        return datetime(d.year, d.month, d.day, pod.get("hora", 4), 0, tzinfo=TZ) <= hoje
+    return d <= hoje
+
+
+def gerar_feed(pod: dict, episodios: list, hoje) -> str:
     rss = ET.Element("rss", {"version": "2.0"})
     c = _sub(rss, "channel")
     _sub(c, "title", pod["titulo"])
@@ -43,7 +52,7 @@ def gerar_feed(pod: dict, episodios: list, hoje: date) -> str:
     _sub(dono, f"{{{IT}}}name", pod["autor"])
     if pod.get("email"):
         _sub(dono, f"{{{IT}}}email", pod["email"])
-    for ep in sorted((e for e in episodios if date.fromisoformat(e["data"]) <= hoje), key=lambda e: e["data"], reverse=True):
+    for ep in sorted((e for e in episodios if _saiu(e, pod, hoje)), key=lambda e: e["data"], reverse=True):
         d = date.fromisoformat(ep["data"])
         i = _sub(c, "item")
         _sub(i, "title", ep["titulo"])
@@ -64,10 +73,10 @@ def main(argv=None):
     pasta = argv[0] if argv else os.path.dirname(os.path.abspath(__file__))
     pod = json.load(open(os.path.join(pasta, "podcast.json"), encoding="utf-8"))
     eps = json.load(open(os.path.join(pasta, "episodios.json"), encoding="utf-8"))
-    hoje = datetime.now(TZ).date()
+    agora = datetime.now(TZ)
     with open(os.path.join(pasta, "feed.xml"), "w", encoding="utf-8") as f:
-        f.write(gerar_feed(pod, eps, hoje))
-    print(f"feed.xml: {sum(1 for e in eps if date.fromisoformat(e['data']) <= hoje)} episódio(s) até {hoje}")
+        f.write(gerar_feed(pod, eps, agora))
+    print(f"feed.xml: {sum(1 for e in eps if _saiu(e, pod, agora))} episódio(s) até {agora:%d/%m %Hh%M}")
 
 
 if __name__ == "__main__":

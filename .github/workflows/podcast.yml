@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   schedule:
-    - cron: "10 7 * * *"   # 04:10 em Brasília: libera o episódio do dia no feed
+    - cron: "5 * * * *"    # 14/12: de hora em hora; cada podcast sai na hora dele (campo "hora" do podcast.json)
   workflow_dispatch:
 
 permissions:
