@@ -4,6 +4,7 @@ Só entram os episódios cuja data e hora ("hora" do podcast.json) já chegaram 
 enviados com antecedência. 14/12, dono: grade aprovada; o workflow roda de hora em hora para soltar cada um na hora.
 Uso: python3 podcast/gerar_feed.py [pasta]   (lê pasta/podcast.json e pasta/episodios.json; padrão: podcast/)
 Serve para mais de um podcast: o campo "guid" do podcast.json prefixa o id dos episódios e "hora" é a hora de saída.
+"op3": true passa o áudio pelo prefixo do OP3 (op3.dev), que conta os downloads por episódio e por aplicativo.
 """
 import json
 import os
@@ -58,7 +59,10 @@ def gerar_feed(pod: dict, episodios: list, hoje) -> str:
         _sub(i, "title", ep["titulo"])
         _sub(i, "description", ep["descricao"])
         _sub(i, f"{{{IT}}}summary", ep["descricao"])
-        _sub(i, "enclosure", url=pod["base"] + ep["arquivo"], length=ep["bytes"], type="audio/mpeg")
+        url = pod["base"] + ep["arquivo"]
+        if pod.get("op3"):   # 14/12, dono: "Sim, ponha o OP3" (op3.dev, grátis e aberto): conta os downloads por app
+            url = "https://op3.dev/e/" + url.removeprefix("https://")
+        _sub(i, "enclosure", url=url, length=ep["bytes"], type="audio/mpeg")
         _sub(i, "guid", f"{pod.get('guid', 'dinohoroscopo')}-{ep['data']}", isPermaLink="false")
         _sub(i, "pubDate", format_datetime(datetime(d.year, d.month, d.day, pod.get("hora", 4), 0, tzinfo=TZ)))
         _sub(i, f"{{{IT}}}duration", ep["duracao_s"])
