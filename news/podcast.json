@@ -1,0 +1,12 @@
+{
+ "titulo": "Dino News IA: o resumo de tecnologia",
+ "descricao": "Todo dia, em uns 5 minutos, as novidades de tecnologia e inteligência artificial que mudam o seu dia a dia, contadas de um jeito simples e sempre com a fonte oficial. Narração com voz gerada por IA.",
+ "autor": "Dino News IA",
+ "site": "https://www.youtube.com/@dinonewsia",
+ "base": "https://diegofelippe.github.io/dinocuts/news/",
+ "capa": "capa.jpg",
+ "categoria": "Technology",
+ "idioma": "pt-br",
+ "guid": "dinonewsia",
+ "hora": 6
+}

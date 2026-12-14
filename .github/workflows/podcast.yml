@@ -28,6 +28,7 @@ jobs:
         run: |
           python3 podcast/gerar_feed.py
           if [ -f versiculo/podcast.json ]; then python3 podcast/gerar_feed.py versiculo; fi
+          if [ -f news/podcast.json ]; then python3 podcast/gerar_feed.py news; fi
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
