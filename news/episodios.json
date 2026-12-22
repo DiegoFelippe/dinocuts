@@ -22,5 +22,13 @@
   "arquivo": "ep/2026-12-22.mp3",
   "bytes": 2375306,
   "duracao_s": 297
+ },
+ {
+  "data": "2026-12-23",
+  "titulo": "ChatGPT vê pela câmera, Claude Sonnet 5.6 de graça e a IA da Meta em grupo | resumo de 23/12",
+  "descricao": "O modelo de voz novo do ChatGPT, que vê pela câmera e acompanha a tela do celular; o Claude Opus 5.6 e o Sonnet 5.6, que vira o padrão de quem usa o Claude de graça; o GPT-Ada ajudando físicos em problemas de décadas e a operação que tirou do ar mais de 245 mil contas ligadas a centros de golpe. No fim, a Muse Network da Meta e se ela já tem data para chegar ao WhatsApp.\n\nFontes oficiais:\n- OpenAI (Introducing GPT-Live-1.2 with full-duplex video) (18/12/2026): https://openai.com/index/introducing-gpt-live-1-2/\n- Anthropic (Introducing Claude Opus 5.6 and Claude Sonnet 5.6) (21/12/2026): https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\n- OpenAI (GPT-Ada helps physicists make progress on decades-old problems) (21/12/2026): https://openai.com/index/gpt-ada-physics/\n- Meta Newsroom (Disrupting the Connectivity Behind Myanmar-Based Scam Centers) (16/12/2026): https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/\n- Meta Newsroom (Muse Network: Connect Your Muses and Get More Done Together) (21/12/2026): https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/\n\nNarração com voz gerada por IA. As fontes oficiais de cada notícia estão abaixo.\nNo YouTube: https://www.youtube.com/@dinonewsia",
+  "arquivo": "ep/2026-12-23.mp3",
+  "bytes": 2445523,
+  "duracao_s": 306
  }
 ]
