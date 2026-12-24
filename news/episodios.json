@@ -30,5 +30,13 @@
   "arquivo": "ep/2026-12-23.mp3",
   "bytes": 2445523,
   "duracao_s": 306
+ },
+ {
+  "data": "2026-12-24",
+  "titulo": "Gemini ganha fiscal contra golpe na IA e ChatGPT responde com telas | resumo de 24/12",
+  "descricao": "O fiscal do Google que confere as ações da inteligência artificial antes de elas acontecerem; o ChatGPT que monta uma tela própria para cada resposta; o GPT-6.2 Cyber, que acha e corrige falhas de segurança; e o balanço de 2026 da Meta, com o Muse para pequenas empresas e óculos de realidade virtual de cerca de 100 gramas. No fim, os semáforos ajustados com dados do Google Maps e a cidade brasileira que está na lista.\n\nFontes oficiais:\n- Google DeepMind (Bringing real-time security oversight to AI agents) (21/12/2026): https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/\n- OpenAI (How we built Intelligent UI in ChatGPT) (18/12/2026): https://openai.com/index/how-we-built-intelligent-ui/\n- OpenAI (Introducing GPT-6.2 Cyber) (21/12/2026): https://openai.com/index/introducing-gpt-6-2-cyber/\n- Meta Newsroom (Meta's 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future) (18/12/2026): https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/\n- Google Research (Inside our project to curb stop-and-go traffic) (17/12/2026): https://blog.google/innovation-and-ai/models-and-research/google-research/green-light-traffic-reduction/\n\nNarração com voz gerada por IA. As fontes oficiais de cada notícia estão abaixo.\nNo YouTube: https://www.youtube.com/@dinonewsia",
+  "arquivo": "ep/2026-12-24.mp3",
+  "bytes": 2434865,
+  "duracao_s": 304
  }
 ]
