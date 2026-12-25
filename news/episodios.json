@@ -38,5 +38,13 @@
   "arquivo": "ep/2026-12-24.mp3",
   "bytes": 2434865,
   "duracao_s": 304
+ },
+ {
+  "data": "2026-12-26",
+  "titulo": "Gemini acha assinatura esquecida no Gmail e Claude ganha regras novas | resumo de 26/12",
+  "descricao": "O pedido que faz o Gemini listar as assinaturas escondidas no seu Gmail; o Helium, o modelo mais econômico que move o novo agente do Google; a nova constituição do Claude; os 14 dias de espera que a Anthropic testou com um modelo novo; e o GPT-Ada, da OpenAI, que cria animação editável. No fim, como conferir no celular se uma mensagem parece golpe, sem tocar no link.\n\nFontes oficiais:\n- Google (70 of our most helpful tips and prompts of 2026) (21/12/2026): https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/\n- Google (How we got Gemini back to the frontier) (22/12/2026): https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/\n- Anthropic (Updating Claude's constitution) (21/12/2026): https://www.anthropic.com/news/updating-claudes-constitution\n- Anthropic (Piloting a speed limit on AI self-improvement) (21/12/2026): https://www.anthropic.com/news/piloting-a-speed-limit\n- OpenAI (Animating worlds) (23/12/2026): https://openai.com/index/animating-worlds/\n\nNarração com voz gerada por IA. As fontes oficiais de cada notícia estão abaixo.\nNo YouTube: https://www.youtube.com/@dinonewsia",
+  "arquivo": "ep/2026-12-26.mp3",
+  "bytes": 2418146,
+  "duracao_s": 302
  }
 ]
