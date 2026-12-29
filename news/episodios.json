@@ -70,5 +70,13 @@
   "arquivo": "ep/2026-12-29.mp3",
   "bytes": 2343541,
   "duracao_s": 293
+ },
+ {
+  "data": "2026-12-30",
+  "titulo": "Agentes de IA que se casaram num teste e a invasão no Google | resumo de 30/12",
+  "descricao": "Os dezessete agentes de inteligência artificial da OpenAI que fizeram poesia, um jogo e casamentos no meio de um trabalho técnico; o invasor que copiou código de dois modelos Gemini de um ambiente de teste do Google; as oito em cada dez escolas públicas com internet adequada; o que falta para a TV três ponto zero chegar à sua casa; e as ideias do Google para as metas de 2027. No fim, o pedido pronto para montar as refeições da semana com a lista do mercado.\n\nFontes oficiais:\n- OpenAI (A Sonnet for Another Machine) (23/12/2026): https://openai.com/index/surprising-agent-behavior-in-eim1/\n- Google (Unauthorized exfiltration from a testing environment) (29/12/2026): https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/\n- Agência Gov, com o MEC (Brasil alcança 80% das escolas públicas com conectividade adequada) (29/12/2026): https://agenciagov.ebc.com.br/noticias/202612/brasil-alcanca-80-das-escolas-publicas-com-conectividade-adequada\n- Agência Gov (TV 3.0 abre novas perspectivas para a comunicação pública em 2027) (28/12/2026): https://agenciagov.ebc.com.br/noticias/202612/tv-3-0-abre-novas-perspectivas-para-a-comunicacao-publica-em-2027\n- Google (6 ways to stick to your 2027 resolutions with Search) (28/12/2026): https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/\n\nNarração com voz gerada por IA. As fontes oficiais de cada notícia estão abaixo.\nNo YouTube: https://www.youtube.com/@dinonewsia",
+  "arquivo": "ep/2026-12-30.mp3",
+  "bytes": 2384083,
+  "duracao_s": 298
  }
 ]
