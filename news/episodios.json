@@ -78,5 +78,13 @@
   "arquivo": "ep/2026-12-30.mp3",
   "bytes": 2384083,
   "duracao_s": 298
+ },
+ {
+  "data": "2026-12-31",
+  "titulo": "Multa de trânsito agora chega pelo celular e o ECA Digital nas redes | resumo de 31/12",
+  "descricao": "A notificação de multa que passa a ser digital a partir de primeiro de janeiro; o que o ECA Digital exige das redes e dos jogos usados por crianças e adolescentes; os modelos novos do Claude, lançados em 21 de dezembro; o Nano Banana 3, que edita só um pedaço da imagem no Gemini; e o Lyria 4, que cria música para os Shorts. No fim, o caminho para continuar recebendo a multa por carta.\n\nFontes oficiais:\n- Agência Gov, com informações do Ministério dos Transportes (29/12/2026): https://agenciagov.ebc.com.br/noticias/202612/notificacoes-de-multas-de-transito-passam-a-ser-digitais-a-partir-de-1o-de-janeiro-de-2027\n- Agência Gov, com informações do Ministério da Justiça e Segurança Pública (29/12/2026): https://agenciagov.ebc.com.br/noticias/202612/da-etiopia-a-argentina-eca-digital-coloca-o-brasil-como-referencia-do-sul-global-na-protecao-de-criancas-na-internet\n- Anthropic (Introducing Claude Opus 5.6 and Claude Sonnet 5.6) (21/12/2026): https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\n- Google (Nano Banana 3 no aplicativo Gemini), em português do Brasil (08/12/2026): https://blog.google/intl/pt-br/novidades/tecnologia/nano-banana-3-gemini-app/\n- Google DeepMind (Lyria 4) (15/12/2026): https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/\n\nNarração com voz gerada por IA. As fontes oficiais de cada notícia estão abaixo.\nNo YouTube: https://www.youtube.com/@dinonewsia",
+  "arquivo": "ep/2026-12-31.mp3",
+  "bytes": 2308014,
+  "duracao_s": 288
  }
 ]
